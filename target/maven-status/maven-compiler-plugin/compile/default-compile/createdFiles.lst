@@ -1,0 +1,9 @@
+com/victordeglon/aegisenchants/listeners/DamageListener.class
+com/victordeglon/aegisenchants/listeners/ForgeListener.class
+com/victordeglon/aegisenchants/AegisEnchants.class
+com/victordeglon/aegisenchants/ConfigManager$EnchantConfig.class
+com/victordeglon/aegisenchants/EnchantManager.class
+com/victordeglon/aegisenchants/ConfigManager.class
+com/victordeglon/aegisenchants/util/AegisUtils.class
+com/victordeglon/aegisenchants/commands/AscEnchCommand.class
+com/victordeglon/aegisenchants/listeners/InventoryValidateListener.class

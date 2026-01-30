@@ -1,0 +1,8 @@
+/workspaces/aegisEnchants_mc/src/main/java/com/victordeglon/aegisenchants/AegisEnchants.java
+/workspaces/aegisEnchants_mc/src/main/java/com/victordeglon/aegisenchants/ConfigManager.java
+/workspaces/aegisEnchants_mc/src/main/java/com/victordeglon/aegisenchants/listeners/InventoryValidateListener.java
+/workspaces/aegisEnchants_mc/src/main/java/com/victordeglon/aegisenchants/listeners/DamageListener.java
+/workspaces/aegisEnchants_mc/src/main/java/com/victordeglon/aegisenchants/util/AegisUtils.java
+/workspaces/aegisEnchants_mc/src/main/java/com/victordeglon/aegisenchants/commands/AscEnchCommand.java
+/workspaces/aegisEnchants_mc/src/main/java/com/victordeglon/aegisenchants/EnchantManager.java
+/workspaces/aegisEnchants_mc/src/main/java/com/victordeglon/aegisenchants/listeners/ForgeListener.java

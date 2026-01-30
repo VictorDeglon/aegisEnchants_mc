@@ -1,0 +1,41 @@
+# AegisEnchants configuration (defaults - tune to taste)
+enchants:
+  SHARPNESS:
+    maxLevel: 10
+    vanillaCap: 5
+    curve: LOG
+    pvpMultiplier: 0.6
+    pveMultiplier: 1.0
+  PROTECTION:
+    maxLevel: 10
+    vanillaCap: 4
+    curve: LOG
+    pvpMultiplier: 0.6
+    pveMultiplier: 1.0
+  UNBREAKING:
+    maxLevel: 10
+    vanillaCap: 3
+    curve: LOG
+    pvpMultiplier: 1.0
+    pveMultiplier: 1.0
+
+aegis:
+  recipe:
+    enabled: true
+    ingredients:
+      nether_star: 1
+      armor_trims: 4
+      echo_shards: 16
+      diamonds: 64
+      ancient_debris: 64
+      totem: 1
+    xp_cost_levels: 150
+    cooldown_seconds: 86400
+    failure_chance: 0.0
+  beacon_range: 5
+
+protection:
+  maxCombinedPvpReduction: 0.45
+
+gui:
+  enableForgeGui: true

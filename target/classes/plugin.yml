@@ -1,0 +1,14 @@
+name: AegisEnchants
+main: com.victordeglon.aegisenchants.AegisEnchants
+version: 0.1.0
+api-version: 1.21
+authors: [VictorDeglon]
+description: Extended enchant progression and Aegis protection forge
+commands:
+  ascench:
+    description: Admin commands for AegisEnchants
+    usage: /ascench <reload|givebook|forge|debug|setAegis>
+    permission: aegis.admin
+permissions:
+  aegis.admin:
+    default: op
